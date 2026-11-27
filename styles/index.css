@@ -21,20 +21,35 @@
     background-color: rgba(172, 195, 173, 0.6);
 }
 
-#skills{
-    background-color: rgba(120, 135, 90, 0.8);
+.icon_list{
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    column-gap: 30px;
+    row-gap: 20px;
 }
 
-    .icon_list{
-        padding-top: 20px;
-        display: flex;
-        justify-content: center;
-        flex-wrap: wrap;
-        column-gap: 30px;
-        row-gap: 20px;
-    }
+#skills{
+    background-color: rgba(120, 135, 90, 0.6);
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
 
-    .divider{
-        width: 100%;
-        max-width: 100%;
-    }
+#skills > * {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#skills > div{
+    background-color: rgba(120, 135, 90, 0.7);
+    border: 2px groove hsl(0, 0%, 0%, .5);
+    border-radius: 20px;
+}
+
+ul {
+    font-size: 1.5rem;
+}
