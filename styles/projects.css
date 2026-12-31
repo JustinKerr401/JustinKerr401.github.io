@@ -6,7 +6,7 @@
     background-color: rgba(172, 195, 173, 0.6);
 }
 
-    .blue .component{
+    .blue .component, .blue .demo-images{
         background-color: rgba(223, 255, 255, 0.8);
     }
 
@@ -85,3 +85,27 @@
         width: 100%;
         margin-bottom: 0px;
     }
+
+.demo-images {
+    border: 2px groove hsl(0, 0%, 0%, .5);
+    border-radius: 20px;
+    display: grid;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 1fr 4fr;
+    justify-items: center;
+    align-items: center;
+}
+
+.demo-images img {
+    width: 90%;
+    margin: 10px;
+}
+
+.demo-images p {
+    width: 100%;
+    text-align: center;
+    text-decoration: underline;
+    font-weight: bold;
+    font-size: 1.5em;
+}
